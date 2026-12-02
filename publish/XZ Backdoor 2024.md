@@ -34,7 +34,7 @@ Potentially state backed sabotage
 
 # CVE-2024-3094
 ---
-Microsoft developer Andres Freund
+Microsoft developer Andres Freund found it due to the slight slowdown with processing SSH requests. However, when the volume of data is excessive this became a much larger problem
 
 
 Human centred tenacity from both sides, persistent attacker
