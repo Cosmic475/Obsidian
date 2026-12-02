@@ -28,3 +28,7 @@ One piece of software which depended on Liblzma is SSH Daemon which is responsib
 
 - NOT cyber terrorism - only a single private key could send payloads
 Potentially state backed sabotage
+
+
+
+# CVE-2024-3094
