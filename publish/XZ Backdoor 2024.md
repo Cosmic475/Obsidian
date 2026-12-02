@@ -16,5 +16,7 @@ One piece of software which depended on Liblzma is SSH Daemon which is responsib
 
 ## Gia Tan
 ---
-- Began making progressively large con
+- Began making progressively large contributions to the XZ project
+- Gains reputation as being a genuinely knowledgeable developer
+- Finally is allowed to contribute to release versions
 Potentially state backed sabotage
