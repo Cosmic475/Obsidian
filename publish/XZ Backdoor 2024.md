@@ -44,3 +44,7 @@ APT29
 
 
 Still firewalled as a mitigation
+
+
+
+Research futher: Implement a version of the attack myself using virtual environments
