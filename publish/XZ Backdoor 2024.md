@@ -37,7 +37,7 @@ Potentially state backed sabotage
 Microsoft developer Andres Freund
 
 
-Human centred tenacity from both sides, persistant attacker
+Human centred tenacity from both sides, persistent attacker
 
 
 APT29
