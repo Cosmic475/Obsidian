@@ -14,7 +14,7 @@ One piece of software which depended on Liblzma is SSH Daemon which is responsib
 - Has to bind to port 22, which is privileged on UNIX systems
 
 
-## Gia Tan
+## Jia Tan
 ---
 - Began making progressively large contributions to the XZ project
 - Gains reputation as being a genuinely knowledgeable developer
