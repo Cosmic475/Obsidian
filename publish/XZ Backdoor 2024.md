@@ -23,5 +23,6 @@ One piece of software which depended on Liblzma is SSH Daemon which is responsib
 
 ## How the exploit actually worked
 ---
-- The patch included a variety of test files to see how the program would respond to a variety of malformed requests, one of which was complete junk (some degree of regex) and eventually gets expanded into the 
+- The patch included a variety of test files to see how the program would respond to a variety of malformed requests, one of which was complete junk (some degree of regex) and eventually gets expanded into the main XZ library
+- When XZ is run, it has a few background checks such as the OS it is running on, and that its working on SSHD. I
 Potentially state backed sabotage
