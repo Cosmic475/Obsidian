@@ -20,4 +20,8 @@ One piece of software which depended on Liblzma is SSH Daemon which is responsib
 - Gains reputation as being a genuinely knowledgeable developer
 - Finally is allowed to contribute to release versions
 
+
+## How the exploit actually worked
+---
+- The patch included a variety of test files to see how the program would respond to a variety of malformed requests, one of which was complete junk
 Potentially state backed sabotage
