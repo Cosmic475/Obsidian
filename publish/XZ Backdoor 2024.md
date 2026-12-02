@@ -32,3 +32,5 @@ Potentially state backed sabotage
 
 
 # CVE-2024-3094
+---
+Microsoft developer Andres Freund
